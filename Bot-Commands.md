@@ -1,5 +1,3 @@
-# Bot Commands
-
 Available bot commands
 
 ## r/entities ?type(channel/server)

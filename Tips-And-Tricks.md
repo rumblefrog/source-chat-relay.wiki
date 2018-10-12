@@ -1,4 +1,4 @@
-# Tips and Tricks
+Some miscellaneous tips & tricks
 
 ## Global Broadcast
 

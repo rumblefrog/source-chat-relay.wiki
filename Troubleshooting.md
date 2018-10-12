@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Common problems & steps to troubleshoot
 
 ### Game server is not connecting to the relay server? (No Entity)

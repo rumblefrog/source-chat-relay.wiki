@@ -1,5 +1,3 @@
-# Filters
-
 The filter is useful if you wish to drop certain messages whether it be commands or just unsolicited messages
 
 To enable filters:

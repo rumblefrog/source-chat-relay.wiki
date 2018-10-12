@@ -1,5 +1,3 @@
-# Recommended Hosts
-
 Many people ask me what host this can work on, so here are some referrals
 
 - [Vultr](https://www.vultr.com/?ref=7553630)

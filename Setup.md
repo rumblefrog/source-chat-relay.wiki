@@ -1,5 +1,3 @@
-# Setup
-
 ## Prerequisites
 
 Make sure you have the following before proceeding with the installation

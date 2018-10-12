@@ -1,5 +1,3 @@
-# In-game Prefixes
-
 Prefix requirement with optional permission flag
 
 With this feature, you may optionally require a prefix to be prefixed infront of the message for it to send to the relay server, ontop of that, you may also require
