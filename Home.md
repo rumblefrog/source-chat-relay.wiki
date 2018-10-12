@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="assets/logo/cloud-computing_256.svg" width="250">
+    <img src="assets/logo/cloud-computing_256.png" width="250">
 </p>
 
 <p>
