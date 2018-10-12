@@ -12,7 +12,7 @@ Make sure you have the following before proceeding with the installation
 
 Download the latest release from [releases](https://github.com/rumblefrog/source-chat-relay/releases) for either linux/windows
 
-Note: If you need additional OS/Architectural support, you may build the server binary yourself
+> Note: If you need additional OS/Architectural support, you may build the server binary yourself
 
 ## Installation
 
